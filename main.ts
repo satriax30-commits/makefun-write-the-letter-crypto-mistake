@@ -3,6 +3,10 @@
 // Writes one short, warm letter to /output/entry.txt (or to the directory given as
 // the first argument). Deterministic: the letter is a fixed string, so
 // every run produces byte-identical output. Node 22, stdlib only.
+//
+// Gate: the bounty scores /output/entry.txt as UTF-8 text of 1-700 characters.
+// The letter below is 581 characters, inside the gate with room to spare;
+// keep any future edit under 700 characters or the entry is never judged.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
